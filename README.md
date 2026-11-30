@@ -1,4 +1,4 @@
-![Podshar Bridge](assets/banner.png)
+![Podshar Bridge](assets/podshar-bridge-banner.png)
 
 # Podshar Bridge
 
