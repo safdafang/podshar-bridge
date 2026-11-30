@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <title>Podshar</title>
+</head>
+<body>
+    <div class="app">
+        <header class="titlebar" data-tauri-drag-region>
+            <div class="tb-right">
+                <button class="win-btn min" id="btn-min" tabindex="-1" aria-label="Свернуть">
+                    <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><line x1="1" y1="6" x2="9" y2="6"/></svg>
+                </button>
+                <button class="win-btn close" id="btn-close" tabindex="-1" aria-label="Закрыть">
+                    <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><line x1="2" y1="2" x2="8" y2="8"/><line x1="8" y1="2" x2="2" y2="8"/></svg>
+                </button>
+            </div>
+        </header>
+
+        <div class="content">
+            <div class="masthead">
+                <div class="mh-brand">PODSHAR</div>
+                <div id="mh-status" class="mh-status offline" title="Не в сети"><span class="dot"></span></div>
+            </div>
+
+            <div class="head">
+                <div class="track-num" id="np-num">—</div>
+                <div class="head-meta">
+                    <div class="artist-label" id="np-artist">ОЖИДАНИЕ</div>
+                    <div class="title" id="np-title">ничего не играет</div>
+                </div>
+            </div>
+
+            <div class="art-wrap">
+                <div class="art" id="art">
+                    <div class="cover-fallback">♪</div>
+                    <img id="cover" class="cover" alt=""/>
+                </div>
+
+                <div class="sticker">
+                    <svg width="132" height="132" viewBox="0 0 1500 1500" xmlns="http://www.w3.org/2000/svg">
+                        <path fill="#BBB6DF" d="M1159.12,858.1h-47.51l133.66,379.33c4.97,14.11-5.5,28.9-20.46,28.9h-165.71l-100.71-408.23h-134.88l41.49,408.23h-230.01l41.49-408.23h-134.88l-100.71,408.23h-165.71c-14.96,0-25.43-14.79-20.46-28.9l133.66-379.33h-44.39c-71.5,0-129.47-57.96-129.47-129.47v-167.56l393.03,171.67-212.65-333.95c-46.82-73.52,6-169.77,93.16-169.77h526.98c87.16,0,139.98,96.25,93.16,169.77l-212.65,333.95,393.04-171.67v167.56c0,71.51-57.97,129.47-129.47,129.47Z"/>
+                    </svg>
+                </div>
+
+            </div>
+
+            <div class="progress-wrap">
+                <div class="progress"><div class="bar" id="np-bar"></div></div>
+            </div>
+
+            <div class="foot">
+                <div class="bridge">
+                    <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4">
+                        <path d="M3 4 L7 4 M3 7 L9 7 M3 10 L6 10 L4 13 L8 10 L13 10 L13 4 L3 4 Z" stroke-linejoin="round" stroke-linecap="round"/>
+                    </svg>
+                    <span id="bridge-text">МОСТ → ЗАКРЫТ</span>
+                </div>
+                <span class="ver">v2.0.0</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="bridge.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
