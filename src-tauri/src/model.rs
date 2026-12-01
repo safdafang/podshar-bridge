@@ -82,7 +82,6 @@ impl Track {
             "state": self.artist,
             "assets": {
                 "large_image": self.cover_url.as_deref().unwrap_or("large_logo"),
-                "large_text": "Podshar",
             },
             "buttons": [{ "label": "Listen on Podshar", "url": self.track_url }],
             "instance": false,
@@ -323,6 +322,7 @@ mod tests {
         assert_eq!(a["details"], "Song Title");
         assert_eq!(a["state"], "A, B, C");
         assert!(a["assets"].get("small_image").is_none());
+        assert!(a["assets"].get("large_text").is_none());
         assert_eq!(a["buttons"][0]["url"], "https://podshar.com/track/1");
         assert_eq!(a["timestamps"]["end"], now + 50_000);
         assert_eq!(t.lifetime(now), Duration::from_secs(50) + END_GRACE);

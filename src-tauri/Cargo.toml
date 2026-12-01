@@ -1,6 +1,6 @@
 [package]
 name = "podshar"
-version = "2.0.0"
+version = "2.0.1"
 description = "Podshar Desktop Bridge: Discord Rich Presence for podshar.com"
 authors = ["Podshar"]
 edition = "2021"
